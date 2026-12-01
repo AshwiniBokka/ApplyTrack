@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApplyTrack | Job Application Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ApplyTrack</h1>
+        <p>Your job search, organized.</p>
+    </header>
+
+    <main>
+        <section id="dashboard">
+            <h2>Application Dashboard</h2>
+            <p id="total-count">Total Applications: 0</p>
+            <div id="statistics">
+    <p id="applied-count">Applied: 0</p>
+    <p id="interview-count">Interviews: 0</p>
+    <p id="offer-count">Offers: 0</p>
+    <p id="rejected-count">Rejected: 0</p>
+</div>
+        </section>
+
+        <section id="application-form">
+            <h2>Add an Application</h2>
+
+            <form id="job-form">
+                <input type="text" id="company" placeholder="Company Name" required>
+
+                <input type="text" id="role" placeholder="Job Title" required>
+
+                <input type="date" id="date" required>
+
+                <select id="status">
+                    <option value="Applied">Applied</option>
+                    <option value="Assessment">Assessment</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Offer">Offer</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+                <select id="sort-date">
+    <option value="newest">Newest First</option>
+    <option value="oldest">Oldest First</option>
+</select>
+
+                <button type="submit">Add Application</button>
+            </form>
+        </section>
+
+        <section id="applications">
+            <h2>My Applications</h2>
+            <input
+    type="text"
+    id="search"
+    placeholder="Search company or job title..."
+>
+
+<select id="filter-status">
+    <option value="All">All Statuses</option>
+    <option value="Applied">Applied</option>
+    <option value="Assessment">Assessment</option>
+    <option value="Interview">Interview</option>
+    <option value="Offer">Offer</option>
+    <option value="Rejected">Rejected</option>
+</select>
+            <div id="application-list"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
